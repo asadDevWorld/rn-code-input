@@ -1,6 +1,6 @@
 {
   "name": "@asaddevworld/code-input",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One-time code and PIN inputs for React Native: animated cells, shake on error, SMS autofill, masked mode, and a lock-screen keypad",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",

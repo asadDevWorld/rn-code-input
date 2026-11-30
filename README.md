@@ -6,11 +6,11 @@ One-time code and PIN inputs for React Native. `CodeInput` renders animated cell
 
 
 
-https://github.com/user-attachments/assets/aa0f423d-6991-4ef3-be63-567ca21fa531
+<a href="https://github.com/asadDevWorld/rn-code-input/blob/main/docs/demo.mp4"><img src="https://raw.githubusercontent.com/asadDevWorld/rn-code-input/main/docs/demo.gif" width="300" alt="rn-code-input demo" /></a>
 
 
 
-_Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
+_Demo recorded on the iOS Simulator from the example app, shown at 2x speed. Full video: [docs/demo.mp4](docs/demo.mp4)._
 
 ## Install
 
