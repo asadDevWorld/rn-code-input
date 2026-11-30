@@ -5,7 +5,7 @@ import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
-import { CodeInput, PinPad, type HapticsCallback } from 'rn-code-input';
+import { CodeInput, PinPad, type HapticsCallback } from '@asaddevworld/code-input';
 
 const colors = {
   bg: '#0F1115',
