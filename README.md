@@ -1,5 +1,7 @@
 # rn-code-input
 
+[![npm](https://img.shields.io/npm/v/@asaddevworld/code-input)](https://www.npmjs.com/package/@asaddevworld/code-input)
+
 One-time code and PIN inputs for React Native. `CodeInput` renders animated cells for an OTP or passcode: digits pop in, the row shakes and turns red on a wrong code, SMS autofill works on iOS and Android, and a masked mode shows dots for PINs. `PinPad` is a lock-screen keypad with a dot indicator, an async check, and a biometric key. Animations run with Reanimated.
 
 
