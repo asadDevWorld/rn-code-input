@@ -13,13 +13,13 @@ _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/d
 ## Install
 
 ```bash
-npm install rn-code-input react-native-reanimated react-native-worklets
+npm install @asaddevworld/code-input react-native-reanimated react-native-worklets
 ```
 
 With Expo:
 
 ```bash
-npx expo install rn-code-input react-native-reanimated react-native-worklets
+npx expo install @asaddevworld/code-input react-native-reanimated react-native-worklets
 ```
 
 Requires React Native 0.76 or newer and Reanimated 4.
@@ -27,7 +27,7 @@ Requires React Native 0.76 or newer and Reanimated 4.
 ## Usage
 
 ```tsx
-import { CodeInput, PinPad } from 'rn-code-input';
+import { CodeInput, PinPad } from '@asaddevworld/code-input';
 
 <CodeInput
   length={6}
